@@ -1,2 +1,7 @@
 hello github
+<<<<<<< HEAD
 this is the third line
+=======
+this is the second line
+>>>>>>> feature1
+this is the fourth line
